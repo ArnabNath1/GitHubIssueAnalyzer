@@ -17,7 +17,7 @@ A service to fetch, cache, and analyze GitHub issues using natural language prom
    pip install -r requirements.txt
    ```
 2. **Setup Environment**:
-   The `.env` file is already pre-configured with the API Key for the demo.
+   The `.env` file is already pre-configured with the API Key for the demo and the name of the model (gemini-2.5-flash).
 3. **Run the Server**:
 
    ```bash
